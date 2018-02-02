@@ -6,6 +6,12 @@
 
 ## 進階使用
 
+### 教學資源
+* [李宏毅 (Hung-yi Lee)](http://speech.ee.ntu.edu.tw/~tlkagk/talk.html)
+
+### Datasets
+* [Datasets for Natural Language Processing](https://github.com/karthikncode/nlp-datasets)
+
 ## 問題回饋
 
 ## 駐校服務團隊
